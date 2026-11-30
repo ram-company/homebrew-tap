@@ -1,6 +1,6 @@
 cask "pool" do
-  version "0.1.2"
-  sha256 "cca2d516327cc303643a7662a0da81fbe9a2a632119660aaf4fe5e4d8c07fb90"
+  version "0.1.3"
+  sha256 "5c7533b30af56ff7629e2257bee4c1e67460dc5af3996ab749a1df3bb51ae28e"
 
   url "https://github.com/ram-company/pool-cli/releases/download/v#{version}/pool-macos-arm64.tar.gz"
   name "Pool CLI"
@@ -31,9 +31,14 @@ cask "pool" do
       ]
 
   caveats <<~EOS
-    Allow Photos access once, then build the index:
+    Allow Photos access once, build the index (the first run downloads the
+    model, about 376 MB; after it, search works with --partial), then search:
       pool permissions request
       pool index
+      pool search "a dog on a beach"
+
+    pool records anonymous usage counts. `pool telemetry` shows what is sent;
+    `pool telemetry disable` or DO_NOT_TRACK=1 turns it off.
 
     After an upgrade, a background indexer you installed keeps running the old
     copy until you run `pool service install` again.
