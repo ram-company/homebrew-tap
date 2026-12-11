@@ -1,6 +1,6 @@
 cask "pool" do
-  version "0.2.6"
-  sha256 "d5c85ea6dad0b4a049e0965dc1b98a8ffee416427e1c817332d0203dcad9a1f9"
+  version "0.2.7"
+  sha256 "6880de34fc2bdb698428d5d0196fa46bff9b3805501d69ab87289ed30975ff1b"
 
   url "https://github.com/ram-company/pool-cli/releases/download/v#{version}/pool-macos-arm64.tar.gz"
   name "Pool CLI"
